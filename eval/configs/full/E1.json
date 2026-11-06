@@ -1,0 +1,10 @@
+{
+  "name": "full",
+  "instances_per_cell": 200,
+  "n_values": [8, 10, 12, 14, 16],
+  "families": ["chains", "layered"],
+  "rho_wp": [-0.8, 0.0],
+  "rho": 0.25,
+  "beam": 1024,
+  "time_limit_s": 10.0
+}

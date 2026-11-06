@@ -1,0 +1,22 @@
+[
+  ["python", "pandas"],
+  ["python", "api"],
+  ["python", "testing"],
+  ["python", "scikit-learn"],
+  ["python", "nlp"],
+  ["sql", "pandas"],
+  ["pandas", "data-viz"],
+  ["pandas", "spark"],
+  ["statistics", "ml"],
+  ["statistics", "nlp"],
+  ["scikit-learn", "ml"],
+  ["ml", "deep-learning"],
+  ["ml", "mlops"],
+  ["docker", "mlops"],
+  ["docker", "cloud"],
+  ["aws", "cloud"],
+  ["git", "docker"],
+  ["testing", "mlops"],
+  ["mlops", "project-management"],
+  ["communication", "project-management"]
+]

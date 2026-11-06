@@ -1,0 +1,35 @@
+[
+  {
+    "id": "l_demo",
+    "name": "Jordan Lee",
+    "weekly_hours_budget": 8.0,
+    "deadline_weeks": 26.0,
+    "cost_budget": 150.0,
+    "masteries": {"python": 0.6, "sql": 0.5, "statistics": 0.35, "excel": 0.9, "pandas": 0.4},
+    "profile": {
+      "priorities": {
+        "python": 0.8,
+        "sql": 0.7,
+        "statistics": 0.8,
+        "ml": 0.9,
+        "scikit-learn": 0.8,
+        "data-viz": 0.6
+      },
+      "verified_masteries": ["excel", "python"],
+      "skill_costs": {"ml": 49.0, "mlops": 79.0, "cloud": 25.0, "spark": 35.0, "deep-learning": 59.0}
+    }
+  },
+  {
+    "id": "l_second",
+    "name": "Alex Kim",
+    "weekly_hours_budget": 12.0,
+    "deadline_weeks": 18.0,
+    "cost_budget": 80.0,
+    "masteries": {"python": 0.85, "sql": 0.3, "pandas": 0.7, "git": 0.8},
+    "profile": {
+      "priorities": {"ml": 1.0, "mlops": 0.9, "python": 0.8},
+      "verified_masteries": ["python", "git"],
+      "skill_costs": {"ml": 49.0, "mlops": 79.0, "cloud": 25.0}
+    }
+  }
+]

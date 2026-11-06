@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: sga-rl
+Version: 2.0.0
+Summary: Gymnasium environment and PPO baseline for SkillGapAI
+Requires-Python: >=3.11
+Requires-Dist: sga-core
+Requires-Dist: sga-synth
+Requires-Dist: numpy>=1.26
+Requires-Dist: gymnasium>=0.29
+Requires-Dist: stable-baselines3>=2.2
+Requires-Dist: torch>=2.2

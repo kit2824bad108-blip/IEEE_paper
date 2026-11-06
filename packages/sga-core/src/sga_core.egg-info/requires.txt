@@ -1,0 +1,8 @@
+numpy>=1.26
+networkx>=3.2
+pydantic>=2.5
+ortools>=9.9
+
+[rl]
+gymnasium>=0.29
+stable-baselines3>=2.2

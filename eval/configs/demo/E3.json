@@ -1,0 +1,9 @@
+{
+  "name": "demo",
+  "n": 8,
+  "train_instances": 40,
+  "heldout": 10,
+  "budgets": [100, 500],
+  "max_steps": 16,
+  "seed": 7
+}

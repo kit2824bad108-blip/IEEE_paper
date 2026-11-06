@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: sga-core
+Version: 2.0.0
+Summary: Pure scheduling core for SkillGapAI
+Requires-Python: >=3.11
+Requires-Dist: numpy>=1.26
+Requires-Dist: networkx>=3.2
+Requires-Dist: pydantic>=2.5
+Requires-Dist: ortools>=9.9
+Provides-Extra: rl
+Requires-Dist: gymnasium>=0.29; extra == "rl"
+Requires-Dist: stable-baselines3>=2.2; extra == "rl"

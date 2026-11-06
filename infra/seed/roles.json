@@ -1,0 +1,47 @@
+[
+  {
+    "id": "r_da",
+    "title": "Data Analyst",
+    "description": "Turn product and business data into decisions with SQL, statistics and clear visual communication.",
+    "skill_weights": {
+      "sql": 1.0,
+      "excel": 0.9,
+      "data-viz": 0.9,
+      "pandas": 0.85,
+      "statistics": 0.8,
+      "python": 0.75,
+      "communication": 0.6
+    }
+  },
+  {
+    "id": "r_ds",
+    "title": "Data Scientist",
+    "description": "Design experiments, build predictive models and communicate evidence to product teams.",
+    "skill_weights": {
+      "python": 1.0,
+      "statistics": 1.0,
+      "ml": 0.95,
+      "scikit-learn": 0.9,
+      "pandas": 0.85,
+      "sql": 0.7,
+      "data-viz": 0.6,
+      "nlp": 0.45
+    }
+  },
+  {
+    "id": "r_mle",
+    "title": "ML Engineer",
+    "description": "Ship reliable machine-learning services and keep them observable in production.",
+    "skill_weights": {
+      "python": 1.0,
+      "ml": 0.95,
+      "scikit-learn": 0.9,
+      "mlops": 0.9,
+      "docker": 0.8,
+      "aws": 0.8,
+      "testing": 0.7,
+      "api": 0.7,
+      "spark": 0.6
+    }
+  }
+]

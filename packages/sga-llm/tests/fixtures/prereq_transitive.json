@@ -1,0 +1,7 @@
+{
+  "edges": [
+    {"prereq": "Python", "successor": "SQL", "confidence": 0.95, "rationale": "Programming first."},
+    {"prereq": "SQL", "successor": "statistics", "confidence": 0.9, "rationale": "Querying first."},
+    {"prereq": "Python", "successor": "statistics", "confidence": 0.92, "rationale": "Redundant shortcut."}
+  ]
+}

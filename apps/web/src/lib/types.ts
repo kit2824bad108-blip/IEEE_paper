@@ -1,0 +1,36 @@
+import type { paths, components } from "./schema";
+
+export type HealthResponse = paths["/api/v1/health"]["get"]["responses"]["200"]["content"]["application/json"];
+export type RoleOut = paths["/api/v1/roles"]["get"]["responses"]["200"]["content"]["application/json"][number];
+export type LearnerOut = paths["/api/v1/learners"]["get"]["responses"]["200"]["content"]["application/json"][number];
+export type GapAnalysisRequest = paths["/api/v1/gap-analysis"]["post"]["requestBody"]["content"]["application/json"];
+export type GapAnalysisResponse = paths["/api/v1/gap-analysis"]["post"]["responses"]["200"]["content"]["application/json"];
+export type GapAnalysis = GapAnalysisResponse;
+export type RoadmapCreateRequest = paths["/api/v1/roadmaps"]["post"]["requestBody"]["content"]["application/json"];
+export type RoadmapResponse = paths["/api/v1/roadmaps"]["post"]["responses"]["200"]["content"]["application/json"];
+export type Roadmap = RoadmapResponse;
+export type RoadmapTaskOut = components["schemas"]["RoadmapTaskOut"];
+export type RoadmapSolverOut = components["schemas"]["RoadmapSolverOut"];
+export type RoadmapObjectiveOut = components["schemas"]["RoadmapObjectiveOut"];
+export type GraphResponse = paths["/api/v1/graph/{role_id}"]["get"]["responses"]["200"]["content"]["application/json"];
+export type GraphEdgeOut = components["schemas"]["GraphEdgeOut"];
+export type GraphNodeOut = components["schemas"]["GraphNodeOut"];
+export type ReviewItem = components["schemas"]["ReviewItem"];
+export type EdgeReviewRequest = paths["/api/v1/graph/edges/review"]["post"]["requestBody"]["content"]["application/json"];
+export type EdgeReviewResponse = paths["/api/v1/graph/edges/review"]["post"]["responses"]["200"]["content"]["application/json"];
+export type BenchmarkRunList = paths["/api/v1/benchmark/runs"]["get"]["responses"]["200"]["content"]["application/json"];
+export type BenchmarkRunResponse = components["schemas"]["BenchmarkRunResponse"];
+export type BenchmarkRunRequest = paths["/api/v1/benchmark/runs"]["post"]["requestBody"]["content"]["application/json"];
+export type BenchmarkRun = BenchmarkRunResponse;
+export type ResumeParseResponse = paths["/api/v1/resumes/parse"]["post"]["responses"]["200"]["content"]["application/json"];
+export type ResumeParse = ResumeParseResponse;
+export type AcceptedSkill = components["schemas"]["AcceptedSkill"];
+export type DroppedSkill = components["schemas"]["DroppedSkill"];
+export type PlanEventResponse = components["schemas"]["PlanEventResponse"];
+export type PlanDiff = components["schemas"]["PlanDiff"];
+export type PlanEventRequest = components["schemas"]["PlanEventRequest"];
+export type ScheduleSlot = components["schemas"]["ScheduleSlot"];
+
+export type Graph = GraphResponse;
+export type Role = RoleOut;
+export type Learner = LearnerOut;

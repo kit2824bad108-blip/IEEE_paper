@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sga-api"
+version = "2.0.0"
+description = "SkillGapAI HTTP API and persistence layer"
+requires-python = ">=3.11"
+dependencies = [
+  "sga-core",
+  "sga-llm",
+  "fastapi>=0.110",
+  "uvicorn[standard]>=0.29",
+  "sqlalchemy>=2.0",
+  "alembic>=1.13",
+  "pydantic>=2.5",
+  "pypdf>=4.0",
+  "python-docx>=1.1",
+  "python-multipart>=0.0.9",
+  "psycopg[binary]>=3.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]

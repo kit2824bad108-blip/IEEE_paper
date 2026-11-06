@@ -1,0 +1,11 @@
+{
+  "name": "full",
+  "seeds": 50,
+  "n": 200,
+  "family": "layered",
+  "solver": "astar-anytime",
+  "fail_rates": [0.1, 0.2],
+  "budget_cut": 0.5,
+  "deadline_cut": 0.25,
+  "threshold": 0.03
+}

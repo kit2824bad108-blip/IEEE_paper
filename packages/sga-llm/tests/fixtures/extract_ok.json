@@ -1,0 +1,22 @@
+{
+  "skills": [
+    {
+      "raw_term": "Python",
+      "normalized_candidate": "Python",
+      "confidence": 0.97,
+      "span": {"start": 110, "end": 116, "quote": "Python"}
+    },
+    {
+      "raw_term": "SQL",
+      "normalized_candidate": "SQL",
+      "confidence": 0.95,
+      "span": {"start": 164, "end": 167, "quote": "SQL"}
+    },
+    {
+      "raw_term": "data visualization",
+      "normalized_candidate": "data visualization",
+      "confidence": 0.9,
+      "span": {"start": 249, "end": 267, "quote": "data visualization"}
+    }
+  ]
+}

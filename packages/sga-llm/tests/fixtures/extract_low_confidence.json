@@ -1,0 +1,10 @@
+{
+  "skills": [
+    {
+      "raw_term": "SQL",
+      "normalized_candidate": "SQL",
+      "confidence": 0.31,
+      "span": {"start": 164, "end": 167, "quote": "SQL"}
+    }
+  ]
+}

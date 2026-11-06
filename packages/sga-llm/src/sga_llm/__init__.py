@@ -1,0 +1,80 @@
+"""Grounded, provider-agnostic LLM pipeline for SkillGapAI."""
+
+from .client import (
+    FixtureLLM,
+    LLMClient,
+    LLMError,
+    OpenAICompatibleClient,
+    from_env,
+)
+from .extract import curated_extract, extract_skills
+from .gates import (
+    CONFIDENCE_THRESHOLD,
+    NORMALIZATION_THRESHOLD,
+    SPAN_THRESHOLD,
+    NormalizationResult,
+    SpanCheck,
+    normalize_term,
+    verify_span,
+)
+from .prereq import propose_edges, validate_edge_proposals
+from .prompts import PROMPT_EXTRACT, PROMPT_PREREQ, PROMPT_ROLE, prompt_hash
+from .roles import normalize_weights, validate_role_weights, weight_skills
+from .schemas import (
+    AcceptedSkill,
+    ApprovedEdge,
+    AuditRecord,
+    DroppedSkill,
+    EvidenceSpan,
+    ExtractionOutcome,
+    ExtractionResponse,
+    PrereqEdgeProposal,
+    PrereqOutcome,
+    PrereqResponse,
+    RejectedEdge,
+    ReviewItem,
+    RoleWeightOutcome,
+    SkillExtraction,
+    TaxonomySkill,
+)
+
+__all__ = [
+    "CONFIDENCE_THRESHOLD",
+    "NORMALIZATION_THRESHOLD",
+    "PROMPT_EXTRACT",
+    "PROMPT_PREREQ",
+    "PROMPT_ROLE",
+    "SPAN_THRESHOLD",
+    "AcceptedSkill",
+    "ApprovedEdge",
+    "AuditRecord",
+    "DroppedSkill",
+    "EvidenceSpan",
+    "ExtractionOutcome",
+    "ExtractionResponse",
+    "FixtureLLM",
+    "LLMClient",
+    "LLMError",
+    "NormalizationResult",
+    "OpenAICompatibleClient",
+    "PrereqEdgeProposal",
+    "PrereqOutcome",
+    "PrereqResponse",
+    "RejectedEdge",
+    "ReviewItem",
+    "RoleWeightOutcome",
+    "SkillExtraction",
+    "SpanCheck",
+    "TaxonomySkill",
+    "curated_extract",
+    "extract_skills",
+    "from_env",
+    "normalize_term",
+    "normalize_weights",
+    "prompt_hash",
+    "propose_edges",
+    "validate_edge_proposals",
+    "validate_role_weights",
+    "verify_span",
+    "weight_skills",
+]

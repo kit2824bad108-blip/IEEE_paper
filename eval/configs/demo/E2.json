@@ -1,0 +1,11 @@
+{
+  "name": "demo",
+  "n_values": [100, 500, 1000],
+  "families": ["chains", "layered"],
+  "repeats": 1,
+  "memory_n": 100,
+  "rho": 0.2,
+  "rho_wp": -0.8,
+  "beam": 1024,
+  "time_limit_s": 10.0
+}

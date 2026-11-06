@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sga-synth"
+version = "2.0.0"
+description = "Seeded benchmark instance generator for SkillGapAI"
+requires-python = ">=3.11"
+dependencies = [
+  "sga-core",
+  "numpy>=1.26",
+  "networkx>=3.2",
+  "pandas>=2.2",
+  "pyarrow>=15",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

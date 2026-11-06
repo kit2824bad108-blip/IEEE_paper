@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this artifact, cite the repository and the accompanying manuscript."
+title: "SkillGapAI Research Edition: precedence-constrained weighted learning-roadmap planning"
+version: 2.0.0
+date-released: 2026-10-18
+license: MIT
+type: software
+authors:
+  - name: "SkillGapAI Research Edition contributors"
+keywords:
+  - learning roadmaps
+  - precedence-constrained scheduling
+  - weighted completion time
+  - A-star search
+  - grounded extraction
+abstract: >-
+  A reproducible artifact for grounded skill extraction, deterministic gap analysis,
+  exact and anytime scheduling of learning roadmaps, event-driven replanning, and a
+  six-experiment evaluation harness. Human-subject outcomes were not collected.

@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: sga-synth
+Version: 2.0.0
+Summary: Seeded benchmark instance generator for SkillGapAI
+Requires-Python: >=3.11
+Requires-Dist: sga-core
+Requires-Dist: numpy>=1.26
+Requires-Dist: networkx>=3.2
+Requires-Dist: pandas>=2.2
+Requires-Dist: pyarrow>=15

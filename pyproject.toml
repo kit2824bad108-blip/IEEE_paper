@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skillgap-ai-workspace"
+version = "2.0.0"
+requires-python = ">=3.11"
+description = "SkillGapAI research edition monorepo"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = [".venv", "node_modules", "apps/web", "dist", "runs", "infra/migrations/versions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"**/tests/**" = ["B011"]
+"eval/**" = ["E501"]
+"apps/api/app/routers/*" = ["B008"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+disallow_subclassing_any = false
+files = [
+  "packages/sga-core/src",
+  "packages/sga-llm/src",
+  "packages/sga-synth/src",
+  "packages/sga-rl/src",
+  "apps/api/app",
+  "eval",
+]
+mypy_path = "packages/sga-core/src:packages/sga-llm/src:packages/sga-synth/src:apps/api"
+warn_unused_ignores = false
+exclude = ["(?x)(^|/)(\\.venv|node_modules|runs|dist)/", "(?x)(^|/)tests/"]
+
+[[tool.mypy.overrides]]
+module = [
+  "ortools.*",
+  "networkx.*",
+  "rapidfuzz.*",
+  "gymnasium.*",
+  "stable_baselines3.*",
+  "pypdf.*",
+  "docx.*",
+  "matplotlib.*",
+  "scipy.*",
+  "pandas.*",
+]
+ignore_missing_imports = true
+follow_imports = "skip"
+
+[tool.pytest.ini_options]
+testpaths = ["packages", "apps/api/tests", "eval/tests"]
+addopts = "-q --import-mode=importlib"
+markers = [
+  "slow: long-running verification (deselect with -m 'not slow')",
+  "network: tests that would require a network (never run in CI)",
+]
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.coverage.run]
+branch = true
+source = ["sga_core"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true

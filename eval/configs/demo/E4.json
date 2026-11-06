@@ -1,0 +1,11 @@
+{
+  "name": "demo",
+  "instances": 20,
+  "orders": 200,
+  "edge_cases": 20,
+  "edge_threshold": 0.7,
+  "n_values": [8, 10, 12, 14],
+  "families": ["chains", "layered", "random-permutation", "scale-free"],
+  "rho_wp": -0.3,
+  "seed": 7
+}

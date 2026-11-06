@@ -1,0 +1,9 @@
+{
+  "name": "full",
+  "n": 10,
+  "train_instances": 200,
+  "heldout": 50,
+  "budgets": [100, 500, 1000, 5000, 20000],
+  "max_steps": 20,
+  "seed": 7
+}

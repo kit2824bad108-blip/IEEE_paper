@@ -1,0 +1,8 @@
+{
+  "weights": [
+    {"skill": "Python", "relevance": 0.9, "justification": "Core language."},
+    {"skill": "SQL", "relevance": 0.6, "justification": "Warehouse access."},
+    {"skill": "statistics", "relevance": 1.4, "justification": "Analysis core."},
+    {"skill": "Excel", "relevance": 0.8, "justification": "Not in taxonomy."}
+  ]
+}

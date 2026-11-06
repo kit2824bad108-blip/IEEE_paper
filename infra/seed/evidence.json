@@ -1,0 +1,26 @@
+[
+  {
+    "learner_id": "l_demo",
+    "skill_id": "python",
+    "quote": "Built Python data pipelines for a retail forecasting team.",
+    "span": {"start": 0, "end": 53, "quote": "Built Python data pipelines for a retail forecasting team.", "score": 1.0},
+    "source_document_id": "seed_resume_demo",
+    "similarity": 1.0
+  },
+  {
+    "learner_id": "l_demo",
+    "skill_id": "sql",
+    "quote": "Wrote SQL queries against a PostgreSQL warehouse.",
+    "span": {"start": 0, "end": 48, "quote": "Wrote SQL queries against a PostgreSQL warehouse.", "score": 1.0},
+    "source_document_id": "seed_resume_demo",
+    "similarity": 1.0
+  },
+  {
+    "learner_id": "l_second",
+    "skill_id": "python",
+    "quote": "Maintained Python services for a logistics platform.",
+    "span": {"start": 0, "end": 51, "quote": "Maintained Python services for a logistics platform.", "score": 1.0},
+    "source_document_id": "seed_resume_second",
+    "similarity": 1.0
+  }
+]

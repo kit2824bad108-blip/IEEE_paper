@@ -1,0 +1,13 @@
+pyproject.toml
+src/sga_synth/__init__.py
+src/sga_synth/__main__.py
+src/sga_synth/dataset.py
+src/sga_synth/families.py
+src/sga_synth/generator.py
+src/sga_synth/ground_truth.py
+src/sga_synth/resumes.py
+src/sga_synth.egg-info/PKG-INFO
+src/sga_synth.egg-info/SOURCES.txt
+src/sga_synth.egg-info/dependency_links.txt
+src/sga_synth.egg-info/requires.txt
+src/sga_synth.egg-info/top_level.txt

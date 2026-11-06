@@ -1,0 +1,7 @@
+{
+  "name": "full",
+  "weeks": 4,
+  "min_learners": 12,
+  "design": "within-subjects",
+  "data_collected": false
+}

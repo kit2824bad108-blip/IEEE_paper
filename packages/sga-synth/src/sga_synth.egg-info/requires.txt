@@ -1,0 +1,5 @@
+sga-core
+numpy>=1.26
+networkx>=3.2
+pandas>=2.2
+pyarrow>=15
